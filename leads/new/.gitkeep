@@ -1,0 +1,4 @@
+# This folder contains new CSV files to be imported
+# Place your CSV files here and run: npm run import-leads
+
+

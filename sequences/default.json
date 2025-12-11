@@ -1,0 +1,22 @@
+[
+  {
+    "step": 0,
+    "subject": "Quick question about your business",
+    "delay_hours": 0,
+    "body": "<p>Hi {{name}},</p><p>My name is Joel — we run Gatos Grove Cleaning here in the Bay Area.</p><p>We help businesses reduce headaches with consistent, affordable cleaning.</p><p>Would you be open to a quick quote?</p><p>Thanks,<br>Joel</p>"
+  },
+  {
+    "step": 1,
+    "subject": "Following up here",
+    "delay_hours": 48,
+    "body": "<p>Hi {{name}},</p><p>Just bumping this in case you missed it.</p><p>We specialize in helping local businesses keep their spaces spotless without the usual hassles.</p><p>Would a quick 5-minute call be helpful?</p><p>Best,<br>Joel</p>"
+  },
+  {
+    "step": 2,
+    "subject": "Worth a quick chat?",
+    "delay_hours": 96,
+    "body": "<p>Hi {{name}},</p><p>We've helped similar businesses reduce cleaning headaches. Worth exploring?</p><p>I'd be happy to put together a no-obligation quote if you're interested.</p><p>Either way, no worries — just wanted to reach out one more time.</p><p>Thanks,<br>Joel</p>"
+  }
+]
+
+

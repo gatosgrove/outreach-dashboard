@@ -1,0 +1,20 @@
+# environment variables
+.env
+.env.local
+
+# dependencies
+node_modules/
+
+# next.js build
+.next/
+out/
+dist/
+build/
+
+# scraper outputs
+results.csv
+results-*.csv
+
+# misc
+.DS_Store
+

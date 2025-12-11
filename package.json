@@ -1,0 +1,21 @@
+{
+  "name": "google-maps-scraper",
+  "version": "1.0.0",
+  "description": "Google Maps scraper with lead management and email outreach",
+  "main": "scraper.js",
+  "type": "module",
+  "scripts": {
+    "scrape": "node scraper.js",
+    "import-leads": "node services/importer/importer.js",
+    "import-leads:watch": "node services/importer/importer.js --watch",
+    "send-emails": "node services/outbound/sendQueue.js",
+    "send-emails:dry": "node services/outbound/sendQueue.js --dry-run"
+  },
+  "dependencies": {
+    "csv-parse": "^5.6.0",
+    "dotenv": "^16.3.1",
+    "nodemailer": "^6.9.7",
+    "puppeteer-core": "^21.6.1",
+    "sqlite3": "^5.1.7"
+  }
+}
